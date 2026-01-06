@@ -1,0 +1,10 @@
+0||The Alimentum is a child friendly place called Alimentum. It is located in the city centre. 
+1||in the city centre called Alimentum. It is located near the riverside. 
+2||The Alimentum is a children friendly place called Alimentum. It is located in the city centre. 
+3||in the city centre near the city centre.
+4||The Alimentum is a children friendly place called Alimentum. It is located in the riverside area. 
+5||The Alimentum is located in the riverside near the riverside. 
+6||The Alimentum is a children friendly place called Alimentum. It is located in the riverside area. 
+7||The Alimentum is located near the riverside. 
+8||In riverside, there is a children friendly place called The River that serves Chinese food. It is located in the riverside area. 
+9||the riverside is located near the riverside. It has a customer rating of 3 out of 5. 
